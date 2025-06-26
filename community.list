@@ -1,0 +1,10 @@
+# 有中国大陆封锁记录的中文论坛域名
+
+# Linux DO、IDC Flare、V2EX
+DOMAIN-SUFFIX,linux.do
+DOMAIN-SUFFIX,idcflare.com
+DOMAIN-SUFFIX,v2ex.com
+
+# NodeSeek、HostLoc
+DOMAIN-SUFFIX,nodeseek.com
+DOMAIN-SUFFIX,hostloc.com
